@@ -1,0 +1,68 @@
+# BreathingTimer.online - Robots.txt
+# https://breathingtimer.online/
+
+# Allow all search engine crawlers
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /4-7-8.html
+Allow: /box.html
+Allow: /custom.html
+Allow: /faq.html
+Allow: /about-us.html
+Allow: /contact.html
+Allow: /privacy-policy.html
+Allow: /terms.html
+Allow: /free.html
+Allow: /ad-free.html
+Allow: /nosignup.html
+Allow: /voiceguide.html
+
+# Block internal/non-public resources
+Disallow: /.wrangler/
+Disallow: /functions/
+Disallow: /sw.js
+Disallow: /manifest.json
+Disallow: /keyword.txt
+Disallow: /Box_Breathing_Nadi_Shodhan_FAQ.txt
+
+# Googlebot-specific rules
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 2
+
+# Bingbot-specific rules
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 5
+
+# Block AI training crawlers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+# Sitemap location
+Sitemap: https://breathingtimer.online/sitemap.xml
+
+# Host
+Host: https://breathingtimer.online

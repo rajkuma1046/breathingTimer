@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-colormode="cosmos">
+<head>
+    <meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D5PJKMYLEE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-D5PJKMYLEE');
+</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Privacy Policy - BreathingTimer | Secure Breathwork</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Read the Privacy Policy of BreathingTimer. Discover how we protect your privacy using strictly client-side Local Storage in the USA, UAE, and globally.">
+    <meta name="keywords" content="privacy policy, data storage, local storage privacy, breathing timer data, M4tracter India">
+    
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="theme-color" content="#0f0326" id="theme-color-meta">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <script>
+        (function() {
+            const m = localStorage.getItem('prana_colormode') || 'cosmos';
+            document.documentElement.setAttribute('data-colormode', m);
+        })();
+    </script>
+</head>
+<body>
+    <header class="app-header">
+        <a href="index.html" class="logo-link" aria-label="BreathingTimer Home">
+            <img class="app-logo" src="logo.jpg" alt="BreathingTimer Logo" width="32" height="32" style="border-radius: 50%; object-fit: cover; border: 1.5px solid var(--accent-primary); box-shadow: var(--glow);">
+            <span class="logo-text">BreathingTimer</span>
+        </a>
+        <div class="header-controls">
+            <!-- Color Mode Cycle Wrapper -->
+            <div class="color-mode-wrapper">
+                <button id="color-mode-btn" class="icon-btn" aria-label="Cycle color mode" title="Cycle Color Mode">
+                    <span id="mode-badge" class="mode-badge" style="font-size:1.2rem;">🌌</span>
+                    <span class="btn-label" id="color-mode-label">Cosmos</span>
+                </button>
+                <span class="theme-hint-badge">Change Color Theme</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-container">
+        <a href="index.html" class="back-link">&larr; Back to Timer</a>
+        <h1>Privacy Policy</h1>
+        <p><strong>Effective Date:</strong> June 2026</p>
+        
+        <h2>1. Local Storage Only</h2>
+        <p>At BreathingTimer, your privacy is our absolute priority. We strictly use <strong>Local Storage</strong> within your own browser to save your breathing session history and preferences.</p>
+        <p>This means your data never leaves your device. We do not use databases, we do not have user accounts, and we do not transmit your session records to any external servers.</p>
+        
+        <h2>2. No Tracking or Analytics</h2>
+        <p>We do not use third-party trackers, cookies, or analytics scripts that monitor your behavior. Your use of this tool is completely anonymous.</p>
+        
+        <h2>3. Data Deletion</h2>
+        <p>Since all data is stored on your device, you have complete control. You can permanently delete all your session history simply by clearing your browser's site data or cache.</p>
+        
+        <h2>4. Contact Information</h2>
+        <p>If you have any questions about this privacy policy, you can email us at: <a href="mailto:rajkuma1046@gmail.com" style="color: var(--accent-primary); font-weight: 600; text-decoration: none;">rajkuma1046@gmail.com</a>.</p>
+
+        <!-- App Interface Preview Section for Google Images SEO indexing -->
+        <section class="app-preview-section" aria-label="Breathing Timer Interface Preview" style="width: 100%; margin-top: 2.5rem; text-align: center;">
+            <h2 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text);">App Interface Preview</h2>
+            <p style="font-size: 0.88rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 1.5rem; line-height: 1.5;">
+                Explore our distraction-free, highly customizable breathing interface featuring vocal guidance, ambient chimes, and customizable breathing patterns.
+            </p>
+            <div style="display: inline-block; border-radius: var(--r-xl); border: 1px solid var(--border); overflow: hidden; box-shadow: var(--shadow); background: var(--surface); max-width: 320px; width: 100%;">
+                <img src="featured-image.jpg" alt="Online Breathing Timer App Interface with Voice and Audio Settings" 
+                     style="width: 100%; height: auto; display: block; object-fit: cover;" loading="lazy">
+            </div>
+        </section>
+    </div>
+
+    <footer class="app-footer">
+        <div class="footer-links">
+            <a href="about-us.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Disclaimer</a>
+        </div>
+        <p class="copyright-note">All copyrights reserves BreathingTimer under M4tracter India | Email: <a href="mailto:rajkuma1046@gmail.com">rajkuma1046@gmail.com</a></p>
+        <p class="privacy-note">🔒 Privacy First: All session stats and breath preferences are stored locally in your browser cache via <strong>Local Storage</strong>. No personal data is transmitted to external servers.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const colorModeBtn = document.getElementById('color-mode-btn');
+            const modeBadge    = document.getElementById('mode-badge');
+            const modeLabel    = document.getElementById('color-mode-label');
+            const themeMeta    = document.getElementById('theme-color-meta');
+            const htmlEl       = document.documentElement;
+
+            const COLOR_MODES = ['cosmos', 'aurora', 'sunrise'];
+            const MODE_LABELS = { cosmos: '🌌', aurora: '🌊', sunrise: '☀️' };
+            const MODE_NAMES  = { cosmos: 'Cosmos', aurora: 'Aurora', sunrise: 'Sunrise' };
+            const METAS       = { cosmos: '#0f0326', aurora: '#05091a', sunrise: '#ffecd2' };
+
+            function setColorMode(mode) {
+                htmlEl.setAttribute('data-colormode', mode);
+                localStorage.setItem('prana_colormode', mode);
+                if (themeMeta) themeMeta.setAttribute('content', METAS[mode] || METAS.cosmos);
+                if (modeBadge) modeBadge.textContent = MODE_LABELS[mode];
+                if (modeLabel) modeLabel.textContent = MODE_NAMES[mode];
+            }
+
+            const currentMode = localStorage.getItem('prana_colormode') || 'cosmos';
+            setColorMode(currentMode);
+
+            if (colorModeBtn) {
+                colorModeBtn.addEventListener('click', () => {
+                    const cur = htmlEl.getAttribute('data-colormode') || 'cosmos';
+                    const idx = COLOR_MODES.indexOf(cur);
+                    const next = COLOR_MODES[(idx + 1) % COLOR_MODES.length];
+                    setColorMode(next);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "name": "BreathingTimer – Free Online Breathing & Pranayama Timer",
+  "short_name": "BreathingTimer",
+  "description": "Free, ad-free online breathing timer and pranayama guide for Box Breathing, Anulom Vilom, Nadi Shodhan and custom ratios. Privacy-first, local-storage based.",
+  "start_url": "./index.html",
+  "id": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0326",
+  "theme_color": "#a78bfa",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "scope": "./",
+  "categories": ["health", "fitness", "lifestyle", "meditation"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Box Breathing",
+      "short_name": "Box Breathing",
+      "description": "Start a Box Breathing (4-4-4-4) session",
+      "url": "./index.html?preset=box",
+      "icons": [{ "src": "./favicon.png", "sizes": "512x512", "type": "image/png" }]
+    },
+    {
+      "name": "Nadi Shodhan",
+      "short_name": "Nadi Shodhan",
+      "description": "Start an Anulom Vilom Nadi Shodhan session",
+      "url": "./index.html?preset=anulom",
+      "icons": [{ "src": "./favicon.png", "sizes": "512x512", "type": "image/png" }]
+    }
+  ]
+}
